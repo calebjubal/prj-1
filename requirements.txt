@@ -1,5 +1,6 @@
-fastapi
-uvicorn
-spacy
-pydantic
+fastapi==0.115.2
+uvicorn==0.30.1
+spacy==3.7.2
+pydantic==2.8.2
+numpy==1.26.4
 en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1.tar.gz
