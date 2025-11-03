@@ -73,7 +73,3 @@ routers/text_router.py     # API routes for text processing
 
 - Add unit tests for edge cases (empty strings, punctuation-only inputs, mixed languages).
 - Consider contract tests for the FastAPI router using `TestClient` from `fastapi`.
-
-## License
-
-Specify your preferred license in this section to clarify usage rights.
